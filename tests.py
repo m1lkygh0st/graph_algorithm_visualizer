@@ -36,4 +36,4 @@ def test_3_file_structure():
         else:
             print(f"Файл {file} не найден")
 
-    print("✅ Структура файлов проверена")
+    print("Структура файлов проверена")
